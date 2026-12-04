@@ -1,0 +1,61 @@
+HW4 最终 test 运行说明（完整验证实验之后）
+
+当前进度
+主模型、四组消融、R0/R1/R2 训练均已结束：33 份训练记录、42 组验证评估。
+本地核对通过；尚未执行本轮最终 test。这里的脚本只评估已有权重，不训练。
+整个作业还需要 test 结果、完整模型的 app 演示、4–5 分钟视频、报告的最终结果与个人 AI 使用披露，以及 GitHub 提交检查。
+
+固定选择
+先按三个 seed 的平均 validation Macro-F1 选择模型家族，得到 M1_mean。
+部署使用该家族 validation Macro-F1 居中的 seed 23（74.7072%，最佳 epoch 24）。
+checkpoint: runs/full/M1_mean_s23/best.pt
+SHA-256: b26b184d25168c0019887b0fc0059c95bf00f07b9d09cc5d8435f6a1eba6c127
+此规则是在最终 test 之前制定的；test 后不再用 test 分数换模型或 seed。
+同时报告所有 14 个条件、三个 seed 的 test 均值/标准差，保留完整消融与 RL 对照。
+应用单一 checkpoint 的 test 分数要单独报告，不能用三个 seed 的均值替代。
+
+上传
+将随附 run_final_test.sh 上传到 Jupyter 的 hw4-speech-lab 文件夹，
+与 app.py、scripts、speechlab 同一级。也支持放在 scripts 子目录。
+使用现有安装好依赖、能够 import torch 的环境，不用重新安装。
+
+运行（脚本上传在项目根目录时）
+
+cd /sfs/weka/scratch/wsn4bd/deep_learning_hws/hw4-speech-lab
+bash run_final_test.sh --check-only
+bash run_final_test.sh
+
+--check-only 只核对元数据、33 份权重、原代码哈希、PCA、数据划分和目标 checkpoint。
+它显示 CUDA 状态，但不写冻结记录，也不读取 test 预测。
+真正运行需要 CUDA: True 和已有完整 cache/full/frames、evidence、data/crema。
+如果放在 scripts 中，将上面两处命令改为 bash scripts/run_final_test.sh。
+
+脚本顺序
+1. 核对 checkpoint、特征缓存身份、代码及全部训练完成记录。
+2. 创建或核对 runs/full/FINAL_SELECTION.json 和 FINAL_TEST_PROTOCOL.json。
+3. 检查已存在的 test gain NPZ；损坏文件先转存 runs/interrupted，再重新生成。
+4. 为 1,475 条 test 录音提取 0/-6/+6 dB 条件的特征，复用已有有效 gain 文件。
+5. 执行固定的 42 组 test 评估，输出到各自 eval_test 文件夹。
+6. 汇总到 reports/test_full；复算各评估的分类指标，检查样本顺序和 gain 完整性。
+7. 自动打包 hw4-final-test-results-日期_时间.zip，并验证压缩包完整性。
+
+成功标志
+FINAL TEST CHECK PASSED: 42 evaluations, each with 1475 clips and both gain conditions.
+No errors detected in compressed data ...
+DONE. Download this ZIP from Jupyter: hw4-final-test-results-....zip
+
+下载
+在 Jupyter 左侧刷新项目根目录，右键下载上述 ZIP，再发给助手更新报告。
+ZIP 包括 test/val 汇总、逐模型预测、权重、训练记录、日志、冻结记录、配置和代码。
+不会打包原始音频或庞大的 frame/gain 特征缓存。
+
+如果断线
+先重新连接有效 GPU 会话，确认上一轮进程已停止，然后进入项目目录运行同一个脚本。
+它保留训练权重和冻结记录，复用已完成的有效 gain 文件。
+评估会从第一组重新执行，这是重复推理，不是重训；val 结果也不会被覆盖。
+若提示冻结记录与当前选择不一致，不要删除记录，保留错误信息以便检查。
+
+验证范围
+助手已在本地执行 bash 语法检查和 --check-only，核对当前完整验证归档。
+尚未在远端 GPU 执行本脚本，也没有声称最终 test 已完成。
+历史 HW3 已查看过相同 test 演员；本轮冻结不能让它恢复为从未查看的独立测试集。

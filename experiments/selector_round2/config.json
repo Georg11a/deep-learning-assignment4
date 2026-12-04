@@ -1,0 +1,14 @@
+{
+  "version": "selector_round2_v1",
+  "additional_epochs": 20,
+  "anneal_epochs": 10,
+  "tau": 0.5,
+  "batch_size": 32,
+  "clip_grad_norm": 1.0,
+  "variants": ["U_MORE", "L_MORE", "L_ALIGN", "L_COVER"],
+  "seeds": [7, 11, 23],
+  "random_eval_seeds": [101, 102, 103, 104, 105],
+  "loss": "CE only; no KD or RL",
+  "primary_endpoint": "validation macro-F1 after the fixed 20 additional epochs",
+  "secondary_endpoint": "best native validation macro-F1 among epochs 10 through 30, including unchanged initialization"
+}

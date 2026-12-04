@@ -1,0 +1,17 @@
+{
+  "version": "hard_readout_round1_v1",
+  "epochs": 10,
+  "batch_size": 32,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "clip_grad_norm": 1.0,
+  "student_dropout": 0.0,
+  "teacher_temperature": 2.0,
+  "kd_weight": 1.0,
+  "gumbel_tau_start": 2.0,
+  "gumbel_tau_end": 0.5,
+  "selection": "best validation macro-F1; earliest epoch wins ties",
+  "random_eval_seeds": [101, 102, 103, 104, 105],
+  "variants": ["U_CE", "U_KD", "L_CE", "L_KD"],
+  "seeds": [7, 11, 23]
+}

@@ -1,0 +1,8 @@
+{
+  "speechlab/models.py": "58df5bd520a253dfd056baf346d2bf12bc4d990849d13e38e21415a71d47854f",
+  "speechlab/common.py": "ada4aaac26a4f6a451598a81d9d9dd85eeea0c7ae0ac3f3c24734184aad54939",
+  "speechlab/metrics.py": "91b8ff8c82ecee49afd1930fa4321076b5a81cc9042d5942816ecb5634130b6f",
+  "experiments/hard_readout_round1/model.py": "0af0093d06d17e60776c6a823e2195dc31586f61fcc696d20728b52d4f7f8ee5",
+  "experiments/hard_readout_round1/data.py": "91654e6e33d975d369f3fb36761972abccb50b17bfc795953f73572bdc90169c",
+  "experiments/selector_round2/model.py": "8c3d71ecfb4557e026e8d9169a2f21fb09b5e9d596f2d745e15e252dfeebe04b"
+}

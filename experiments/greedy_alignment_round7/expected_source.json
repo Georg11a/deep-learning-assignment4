@@ -1,0 +1,34 @@
+{
+  "source_signature": "b1a93b978a0321b1fba84fc1d089cd0880e86dba4aed1ce61126c0f98b52c892",
+  "parents": {
+    "fold0/seed7": "b5171c235f36e3449fb079c0969df11c87d74f8b4dc94016a409271f65c9b43e",
+    "fold0/seed11": "c7f9d8d1bc12ad059098d6ca99d670ebb9da145c94459e4c85c5739404d30f21",
+    "fold0/seed23": "151be14fa6236d6dc1623e21c46eb350ebdffb79dc960697f8b15fc8022ac39b",
+    "fold1/seed7": "8b8c9f1936fb47cddc064b6deb002149941657a59e9bda02d139c1d11b2ee4bb",
+    "fold1/seed11": "dbda9584074aaacc8f965f0ad0b2c9246304a59d3a508dbf12b971940f17f0b4",
+    "fold1/seed23": "5ca498da3d6dbbec7e6a96934b9ba0ea546eddb5139e0f8768dbe6f60c4e22bc",
+    "fold2/seed7": "8966fc5b016c336f345a01caa74526e491856bd387376a8dceb5e2a0cf615b70",
+    "fold2/seed11": "bc0d9feac427d512fd633beda9d62dc9931dd0eb619be32a489b2b53452843db",
+    "fold2/seed23": "1d4f51964df80d4eaa8530978038622e956eeebd08fc0441eacbe9311905a0df"
+  },
+  "references": {
+    "fold0/seed7/inner": "cf3f2491561bab1c7df7bc36bb621d6f6b65502cc30fdfce3b63285ec5c36e01",
+    "fold0/seed7/outer": "dc568a07dad2019a17c960594ddc1b749de230ab8d3b42d2595efad9510cc3f4",
+    "fold0/seed11/inner": "742df64949a62b05251f9b4fb780e96db214e5aeab9b794c0df27b32bd084eb0",
+    "fold0/seed11/outer": "77cf6687f579354ca863be354f2ddd3138c38f0262adcf532d6a6afa449114eb",
+    "fold0/seed23/inner": "9842735b3b073f81192716d34c61f13019a602eb04146e4f80778666d475a9a7",
+    "fold0/seed23/outer": "f2df286fdde37487e0c81a2a8c8a95837a828e159ace9a62aade86fb7411e36b",
+    "fold1/seed7/inner": "1064b088b996d674012cf7b21a4ea184c4e98be21c8ea7c7b4edacec96ce8741",
+    "fold1/seed7/outer": "561d712e8f70f08ddfafd61c3ace5344b2ada0505d7dfe2c6e791042bfae632d",
+    "fold1/seed11/inner": "637a31a97b320194e299df646cb11ba671d3e399a2765ecbda6983a40dfa60e1",
+    "fold1/seed11/outer": "5fede41cc993faa150500fde99ef27aed2f29c3f612137984472a41081a38538",
+    "fold1/seed23/inner": "418f7d4e087205930613cdeda7910cf0e881df9d6d4162acc0e9a825db0aa192",
+    "fold1/seed23/outer": "d144040181aa4a46dbeee9527cd8500045741d91044295320eb04c8c685b8963",
+    "fold2/seed7/inner": "3ee7d6ee1d5fc06cfa60bf0e1da3cb58bef2010e154d243a609fddda421910b0",
+    "fold2/seed7/outer": "09c72eb7635bcd904511d223c8be01017fba50757d0b762f6c66d1b559d22ebc",
+    "fold2/seed11/inner": "7b5a047ededbf2c8aa1ddf274c5ac8df1a31c4dc78656bc4b6494eaa08d131f1",
+    "fold2/seed11/outer": "c7975135a1559eccb6222419dab1c60949ac1c16d91c98084049194e2ba24937",
+    "fold2/seed23/inner": "08a070a3cc4ec40ec3ba0f3712af2a8d109b913405afd2e69f6ee1cc7125707a",
+    "fold2/seed23/outer": "2e51780ef03fab1949ae370637b838807ab1d1ca2d194ff41335fd4c66d2c892"
+  }
+}

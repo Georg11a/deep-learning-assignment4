@@ -1,0 +1,16 @@
+{
+  "seeds": [7, 11, 23],
+  "dim": 256,
+  "pca_max_frames": 60000,
+  "batch_size": 32,
+  "warmup_epochs": 40,
+  "warmup_lr": 0.001,
+  "adapt_epochs": 30,
+  "adapt_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "hard_initial_epochs": 10,
+  "hard_anneal_epochs": 10,
+  "primary_selection": "Best inner macro-F1, earliest tie, branch initialization eligible",
+  "loss": "CE only; no evidence loss, KD or RL",
+  "comparison": "Shared newly trained fold-local soft parent; all three branches get 30 more epochs"
+}

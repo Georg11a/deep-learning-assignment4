@@ -1,0 +1,10 @@
+{
+  "per_kind": 16,
+  "radii": [0.1, 1.0],
+  "margins": [0.1, 0.0001],
+  "temperature": 0.1,
+  "batch_size": 32,
+  "solver_seconds": 8.0,
+  "validation_tolerance": 0.000001,
+  "solver_tolerance": 0.00000001
+}

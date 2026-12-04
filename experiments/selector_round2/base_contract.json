@@ -1,0 +1,12 @@
+{
+  "speechlab/models.py": "58df5bd520a253dfd056baf346d2bf12bc4d990849d13e38e21415a71d47854f",
+  "speechlab/common.py": "ada4aaac26a4f6a451598a81d9d9dd85eeea0c7ae0ac3f3c24734184aad54939",
+  "speechlab/metrics.py": "91b8ff8c82ecee49afd1930fa4321076b5a81cc9042d5942816ecb5634130b6f",
+  "speechlab/train.py": "57c31e5389cd484901a32dc1d46bf2b066f4cd61a6d31335214651ce32e749d6",
+  "experiments/hard_readout_round1/run.py": "53631c5eb99fff846ef1264438079045d556c0a7fae9a7c0f96fa94e6a56175a",
+  "experiments/hard_readout_round1/test_round1.py": "db34ef17139ea9ab2a560934e9ba2254128f3f8a0e60554dbb828ec244309c0d",
+  "experiments/hard_readout_round1/model.py": "0af0093d06d17e60776c6a823e2195dc31586f61fcc696d20728b52d4f7f8ee5",
+  "experiments/hard_readout_round1/engine.py": "4a36a70f375fd207edb3f60d831f96bb3fde7e300cbba428b943d13eb0f497a5",
+  "experiments/hard_readout_round1/data.py": "91654e6e33d975d369f3fb36761972abccb50b17bfc795953f73572bdc90169c",
+  "experiments/hard_readout_round1/reporting.py": "e77058ab8148f6bdf50250f6db68e7d05c57fc00c7310c7617d0d053a1a2b224"
+}

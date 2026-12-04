@@ -1,0 +1,59 @@
+{
+  "round7_signature": "b8ad02a7875bee646144a1e97cdb2817ff18f240f08cfc814164d2c09dba48c2",
+  "assets": {
+    "fold0/seed7": {
+      "parent": "b5171c235f36e3449fb079c0969df11c87d74f8b4dc94016a409271f65c9b43e",
+      "rank": "6bc02bedecb2a399193bd51f961839cb751f4493d7db83d701df47f835c3bed4",
+      "bank": "fcaa8952b5a8205348598ef38bedd0edc4f379af7edcca86efc096e8d5cf34ea",
+      "rank_info": "23517400aead124e31dc32a51a0eb74bcfc29c2965b84182e14c8d5034c1c991"
+    },
+    "fold0/seed11": {
+      "parent": "c7f9d8d1bc12ad059098d6ca99d670ebb9da145c94459e4c85c5739404d30f21",
+      "rank": "f80ee3a5db33e941a3caa3d214283e5e5f193ecf62f00f70df9d40064b2784c4",
+      "bank": "8ae9b2ab98e71720f09b7fb76f272e56c59597187907966f8446c9a3cedb8d46",
+      "rank_info": "df935756318dd13efa97241bf76e482675e7ddb9050b001b018e938e793ed79f"
+    },
+    "fold0/seed23": {
+      "parent": "151be14fa6236d6dc1623e21c46eb350ebdffb79dc960697f8b15fc8022ac39b",
+      "rank": "6d323c77b37b8bc084a97e46c16c929fa9b15ea00f510c8790e973f9bdd4deb1",
+      "bank": "e0756e3a7765c28ed34455a2159bc7f90b8b8213d6b31755d4a99d5d47b53f35",
+      "rank_info": "6f87cbd497685af455d6c86867f45e221bb59199ae9353417f39672c3b5bf65b"
+    },
+    "fold1/seed7": {
+      "parent": "8b8c9f1936fb47cddc064b6deb002149941657a59e9bda02d139c1d11b2ee4bb",
+      "rank": "42f939da6f6f6dc8da11d5a73c29d74b384471a99e216115dbbca0fcca5f9893",
+      "bank": "3e443e11774250c4649ec1219e562f87a56aef8a42f01ff42d1c788121fb94b7",
+      "rank_info": "b0feaa54e114aee88271aaf0be307e94479494d79ac418af7c7db8f8ae5d9ebd"
+    },
+    "fold1/seed11": {
+      "parent": "dbda9584074aaacc8f965f0ad0b2c9246304a59d3a508dbf12b971940f17f0b4",
+      "rank": "27266b8033352d622278b71893d3a990f3dcdc3f0d317f2f2169859d797c9041",
+      "bank": "22d1a7289db94d2054bb80521748e8fbf6cd19f433b7c8ef16cad635ecab0b99",
+      "rank_info": "cd9ce34e2731bf1049613617afc8f1b74200550206245ec7ebf7700933797d3b"
+    },
+    "fold1/seed23": {
+      "parent": "5ca498da3d6dbbec7e6a96934b9ba0ea546eddb5139e0f8768dbe6f60c4e22bc",
+      "rank": "174026ee3dd8229308f270a181b7eb3b5f57b0b4032aa1c818446015de743641",
+      "bank": "79b49df3d9fc0dadffc90dc3e0777476b607966bcce4bbf05748074a9f36999f",
+      "rank_info": "dc6bb88d09c06ba3b562e853147d93c4ada6bc4d5816cebcb115063824ba4409"
+    },
+    "fold2/seed7": {
+      "parent": "8966fc5b016c336f345a01caa74526e491856bd387376a8dceb5e2a0cf615b70",
+      "rank": "cfd6da652346e1df2492e18d912e396b03f860b96d6cfbeddccf6bf662bb8f58",
+      "bank": "0656bb4a9e49bb8c2f46dbb00a058eeeaf5712d487bab1ed630f50981be903d9",
+      "rank_info": "31277971ad314e9496ef5cfb515bf85119b26557b4892ed81d947d46558cb1e3"
+    },
+    "fold2/seed11": {
+      "parent": "bc0d9feac427d512fd633beda9d62dc9931dd0eb619be32a489b2b53452843db",
+      "rank": "3379ce0ad713659432a7d5432f57aa1549b97f1e24f55329f15c1879a07fe0e2",
+      "bank": "bbb0f9b6109fab55641d1f3bebd3fafbae2fa655829b5ab95df0eca1a7e796f0",
+      "rank_info": "8e6f05944025851dded060cbede040aaaaf2d00cb146d341a6403571111b10aa"
+    },
+    "fold2/seed23": {
+      "parent": "1d4f51964df80d4eaa8530978038622e956eeebd08fc0441eacbe9311905a0df",
+      "rank": "96b4f5e03e740dbb9d1c86d2e84a5ad175c8de9748c506ad7e8d725f40ba227a",
+      "bank": "4a673276ef3cae0a13b30a47a1f97f37cb06ae10f5a88cd900da64a7441520db",
+      "rank_info": "9791572e0407d569ffb7931481fccdfd9295c55d63f325e9a5190d89e398b8cb"
+    }
+  }
+}
